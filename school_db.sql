@@ -13,3 +13,8 @@ INSERT INTO student (name, age, gender) VALUES
 ('Cynthia Otieno', 21, 'Female');
 
 SELECT * FROM student;
+
+CREATE INDEX IdxAge
+ON student (age);
+
+SHOW INDEXES FROM student;
